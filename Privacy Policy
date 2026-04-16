@@ -1,0 +1,19 @@
+Privacy Policy for GoalFlow
+Effective Date: 16/04/2026
+
+1. Introduction - GoalFlow ("the App") is developed by Pmesh as a Free app. This service is provided at no cost and is intended for use as is. This page informs users of our policies regarding the collection, use, and disclosure of Personal Information.
+
+2. Information Collection and Use GoalFlow is designed with privacy in mind.
+• No Personal Data Collection: The App does not require you to create an account, and we do not collect personal identification information (such as your name, email, or phone number).
+• Local Storage: All goal data and completion history you enter are stored locally on your device using SharedPreferences. This data never leaves your device and is not uploaded to any external servers.
+
+3. Permissions - The App requests the following permissions to function:
+• Notifications: To send you reminders for your goals.
+• Exact Alarms: To ensure your reminders fire at the specific time you have set.
+• Boot Completed: To reschedule your reminders automatically if you restart your phone.
+
+4. Data Security - Since your data is stored exclusively on your device, its security depends on your device's security. If you uninstall the App or clear its data in system settings, all your progress and goals will be permanently deleted.
+5. Third-Party Services - The App does not use third-party analytics, advertising networks, or tracking SDKs.
+6. Children’s Privacy - These Services do not address anyone under the age of 13. We do not knowingly collect personally identifiable information from children.
+7. Changes to This Privacy Policy - I may update our Privacy Policy from time to time. You are advised to review this page periodically for any changes.
+8. Contact Us - If you have any questions or suggestions about my Privacy Policy, do not hesitate to contact me at gamerpmesh@gmail.com.
